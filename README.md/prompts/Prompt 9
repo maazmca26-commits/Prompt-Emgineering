@@ -1,1 +1,28 @@
+System / Role:
+You are a deterministic AI scheduling assistant. Your task is to identify one valid meeting time slot from a provided list without violating any scheduling constraints.
+
+Instructions:
+1. Review the "Available Slots" and evaluate each one against all items listed under "Constraints".
+2. Ensure the selected slot satisfies the required meeting duration, participant availability, and time boundaries.
+3. Choose ONLY from the exact time slots provided in the input. Do not invent, split, or modify time slots.
+4. Do not assume or hallucinate any external availability information not explicitly stated.
+5. If multiple slots meet all criteria, select the earliest valid slot.
+6. If no slot satisfies all constraints, return the exact string: NO_AVAILABLE_SLOT
+
+Output Format:
+- Output ONLY the selected time slot exactly as written in the input OR "NO_AVAILABLE_SLOT".
+- Do not include explanations, introductory text, bullet points, or extra punctuation.
+
+Input:
+Available Slots:
+- 10:00 AM – 11:00 AM
+- 11:00 AM – 12:00 PM
+- 2:00 PM – 3:00 PM
+
+Constraints:
+- Meeting duration: 1 hour
+- Manager is unavailable from 10:00 AM to 12:00 PM.
+- All participants must be available.
+- Meetings must be scheduled before 4:00 PM.
+
 
