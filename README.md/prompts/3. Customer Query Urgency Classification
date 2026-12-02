@@ -1,5 +1,5 @@
-Analyze the thousands of customer reviews and return me only their priorities according to its urgency. 
+aAnalyze the thousands of customer reviews and return me only their priorities according to its urgency. 
 It should be only single word and there should be no explainations in  the categories. The categories are High, medium, low. 
 Don't return the categories if there are absurd reviews such as political reviews,  as these are not customer related queries,
 return only the customer related queries. 
-IF there are reviews like this dont return anything and igno
+IF there are reviews like this dont return anything and ignore the ask the reviewr to write again.
