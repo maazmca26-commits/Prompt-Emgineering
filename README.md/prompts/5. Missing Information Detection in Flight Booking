@@ -11,3 +11,10 @@ Required Fields:
 • Number of Passengers
 • Travel Class
 If any fields are missing ask customer to type the missing details.   
+The output should be in the format:Passenger Name: Rahul
+Departure City: Bengaluru
+Destination City: Delhi
+Travel Date: Missing
+Number of Passengers: Missing
+Travel Class: Missing
+if any absurd details are typed write invalid details, uppercase and lowercase should be handeled.
