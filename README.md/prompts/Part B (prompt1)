@@ -1,0 +1,11 @@
+Create a Python function named validate_login that checks whether a user's login details are valid. The function should take email and password as inputs and perform the following tasks:
+1.Check whether the email address is in a valid format using regex.
+2.Validate the password to make sure it meets basic security requirements.
+3.Use the bcrypt library to securely hash passwords with a cost factor of 12 and verify passwords during login.
+4.Add rate limiting to prevent users or attackers from trying multiple incorrect passwords repeatedly.
+5.Handle errors such as empty email, empty password, invalid email format, incorrect password, and database connection problems.
+6.Display suitable error messages when the login details are incorrect.
+7.Make sure sensitive information like passwords is not stored or displayed in error messages.
+8.Follow Python PEP 8 coding standards and use proper variable names.
+9.Add comments and a docstring explaining the function, its parameters, and return values.
+Include try-except blocks to handle unexpected errors without crashing the program.
